@@ -1,10 +1,11 @@
+
 {
   "name": "assignment",
   "version": "1.0.0",
   "description": "",
   "main": "app1.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "vitest run",
     "start": "node server.js"
   },
   "keywords": [],
@@ -12,6 +13,15 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
     "nanoid": "^3.3.18"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "jsdom": "^31.0.1",
+    "vitest": "^5.1.2"
   }
 }
